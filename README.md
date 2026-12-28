@@ -26,7 +26,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [**TrustLance**](https://github.com/ayushfaujdar/TrustLance) | Freelancer platform with escrow — reduces fraudulent transactions, enables fair trade | Next.js · Node.js · TypeScript |
-| [**PHANTOM**](https://github.com/ayushfaujdar) | Private, phone-powered personal command center — your phone is the server | Kotlin · Ktor · React |
+| [**PHANTOM**](https://github.com/ayushfaujdar/PHANTOM) | Private, phone-powered personal command center — your phone is the server | Kotlin · Ktor · React |
 | [**Muse Bridge**](https://github.com/ayushfaujdar) | Android app exposing phone notifications, SMS & calls over a private network | Kotlin |
 | [**HealUp**](https://github.com/ayushfaujdar/HealUp) | Medical & wellness e-commerce site | TypeScript |
 | [**Niraksh**](https://github.com/ayushfaujdar/Niraksh_gaurdian) | Healthcare & disease management — drug interactions, prescription reader, AI chatbot | MERN |
